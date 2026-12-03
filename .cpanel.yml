@@ -1,9 +1,8 @@
-# Despliegue con "Git Version Control" de cPanel (Pull or Deploy > Deploy HEAD Commit).
-# DEPLOYPATH apunta al subdominio de prueba. Cuando el cliente apruebe, cambiar a $HOME/public_html/
+# Despliegue con "Git Version Control" de cPanel (Manage > Pull or Deploy > Deploy HEAD Commit).
+# Publica en el dominio raíz (public_html). El .htaccess reemplaza las reglas del WordPress antiguo.
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=$HOME/nuevo.ayel.cl/
-    - /bin/mkdir -p $DEPLOYPATH
-    - /bin/cp index.html contacto.php $DEPLOYPATH
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp index.html contacto.php .htaccess $DEPLOYPATH
     - /bin/cp -R css img video $DEPLOYPATH

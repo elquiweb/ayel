@@ -13,4 +13,4 @@ Sitio de Ayel Centro Terapéutico (Valle de Elqui). HTML estático con un formul
 1. Hacer push a `main` en GitHub.
 2. En cPanel > Git Version Control > ayel > Pull or Deploy: "Update from Remote" y luego "Deploy HEAD Commit".
 
-Hoy se publica en el subdominio de prueba `nuevo.ayel.cl`. Para pasar a producción, cambiar `DEPLOYPATH` en `.cpanel.yml` a `$HOME/public_html/` (respaldando antes el WordPress antiguo).
+Se publica en `public_html` (dominio raíz). `contacto.php` necesita PHP 7.4 o superior.
