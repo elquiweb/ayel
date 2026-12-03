@@ -25,3 +25,6 @@ ExpiresByType image/svg+xml "access plus 1 month"
 ExpiresByType video/mp4 "access plus 1 month"
 ExpiresByType text/css "access plus 1 week"
 </IfModule>
+
+AddType application/manifest+json .webmanifest
+AddType image/x-icon .ico

@@ -4,5 +4,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
-    - /bin/cp index.html contacto.php .htaccess $DEPLOYPATH
+    - /bin/cp index.html contacto.php .htaccess favicon.ico favicon.svg site.webmanifest $DEPLOYPATH
     - /bin/cp -R css img video $DEPLOYPATH
