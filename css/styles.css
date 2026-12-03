@@ -172,3 +172,12 @@ select option{color:#222}
 .yt b{color:var(--fg)}
 .yt:hover{border-color:var(--sage)}
 .yt .play{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--sage);color:#fff}
+
+/* Ajustes responsive finales */
+@media (max-width:900px){.space-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.space-list{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){
+  header nav{display:none}
+  header .wrap{flex-wrap:nowrap;padding-block:10px}
+  .logo img{height:44px}
+}
