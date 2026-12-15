@@ -3,8 +3,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0}
 img,video{max-width:100%;height:auto}
 [hidden]{display:none!important}
-.aviso{background:#e6f6ef;color:#14532d;border-radius:8px;padding:12px 16px;font-size:.95rem}
-.aviso.error{background:#fdecec;color:#7f1d1d}
+.form-nota{margin:0;font-size:.95rem;opacity:.85}
 
 /* Diseño de un solo tema: fondo blanco siempre, también si el dispositivo está en modo oscuro */
 /* Layout: banda de cerros del Valle de Elqui como hilo visual; secciones en bandas anchas, contenido a 1100px */
